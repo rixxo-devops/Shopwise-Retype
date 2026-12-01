@@ -34,6 +34,8 @@ links:
   link: faq.md
 - text: Troubleshooting
   link: troubleshooting.md
+- text: Support
+  link: support.md
 
 footer:
   copyright: "&copy; Copyright {{ year }} Shopwise App. All rights reserved."

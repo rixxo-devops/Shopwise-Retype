@@ -20,6 +20,7 @@ Shopwise is a powerful integration app that connects your Shopify store with Ord
 4. **[Orderwise Integration](orderwise-integration.md)** - Complete integration setup
 5. **[FAQ](faq.md)** - Answers to common setup and sync questions
 6. **[Troubleshooting](troubleshooting.md)** - Common issues and solutions
+7. **[Support and SLAs](support.md)** - How to raise a request, and when you can expect a response
 
 ## Key Features
 
@@ -42,11 +43,12 @@ Configure payment methods and shipping options to ensure orders process correctl
 
 - Check the **[Troubleshooting Guide](troubleshooting.md)** for common issues
 - Review the **[Log Manager](troubleshooting.md#log-manager)** section for debugging
+- Raise a request through **[Support and SLAs](support.md)**. That page covers the form, impact levels, your support tier, and response times
 - Ensure all prerequisites are met before starting setup
 
 ## Need Help Getting Started?
 
-Get in touch with the [Shopwise team](https://shopwise-orderwise-integration.myshopify.com/pages/contact).
+Raise a ticket from **[Support and SLAs](support.md)**. Please use the support form rather than Slack, WhatsApp or phone, so the request is logged and the response time starts.
 
 ---
 
