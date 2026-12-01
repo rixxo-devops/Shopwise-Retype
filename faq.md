@@ -27,7 +27,16 @@ The key ones to turn on are:
 - **Use variant stock location if default not available**
 - **Override variant disallow settings**
 
-The four customer validation options should also all be ticked.
+The four customer validation options should also all be ticked. Keep **Show sales price inc. tax** on.
+
+### What discount and surcharge records does ShopWise need before orders import?
+
+Each OrderWise company needs two header records on the eCommerce session, looked up by an exact description:
+
+- **Shopwise round discount don't delete** — fixed gross discount, tax code T0
+- **Shopwise round surcharge don't delete** — fixed gross surcharge, tax code T0
+
+Do not delete or rename them. ShopWise uses them when the product lines plus delivery do not match Shopify's order total. See [Balance records](balance-records.md).
 
 ### What interval should I set on the OrderWise session?
 

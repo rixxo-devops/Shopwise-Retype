@@ -34,6 +34,7 @@ Before you begin setting up the integration, ensure you have:
 - Knowledge of your Orderwise base URL
 - Ability to create API export definitions
 - Access to e-commerce session management
+- The two balance records on that session, created before the first order import. See [Balance records](balance-records.md)
 
 ### Shopify Access
 - Admin access to your Shopify store
@@ -50,8 +51,9 @@ Before you begin setting up the integration, ensure you have:
 Once you have access to the app settings, you're ready to:
 
 1. **[Set up your Orderwise session](session-setup.md)** - Configure the e-commerce session
-2. **[Configure the integration](orderwise-integration.md)** - Set up all mapping and sync settings
-3. **[Test the connection](troubleshooting.md)** - Verify everything is working correctly
+2. **[Create the balance records](balance-records.md)** - Discount and surcharge headers ShopWise needs before it imports orders
+3. **[Configure the integration](orderwise-integration.md)** - Set up all mapping and sync settings
+4. **[Test the connection](troubleshooting.md)** - Verify everything is working correctly
 
 ## Need Help Getting Started?
 
