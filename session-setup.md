@@ -51,6 +51,7 @@ Review all settings and confirm they fit your site's behavior:
 ### Tax Configuration
 - **Use Delivery Method system tax code**: **Ticked**
 - **Use CVariant system tax code**: **Ticked**
+- **Show sales price inc. tax**: **Ticked**. Leave this on. ShopWise sends gross line prices and does not ask OrderWise to calculate them. See [Balance records](balance-records.md).
 
 ### Customer Configuration
 - **Add Customer Contact to existing customer if not found**: **Ticked**
@@ -80,13 +81,23 @@ After creating and saving your session, you'll need the Session ID for the Shopw
 
 ![Session ID](images/session-id.png)
 
+## Balance records
+
+Before ShopWise imports orders, create the two discount and surcharge header records for this session. ShopWise looks them up by an exact description. Do not delete or rename them.
+
+Follow **[Balance records](balance-records.md)** and create both:
+
+- **Shopwise round discount don't delete**
+- **Shopwise round surcharge don't delete**
+
 ## Next Steps
 
 With your OrderWise session configured, you're ready to:
 
-1. **[Configure Orderwise Integration](orderwise-integration.md)** - Set up the main integration settings
-2. **[Set up Stock Updates](stock-updates.md)** - Configure inventory synchronization
-3. **[Configure Mappings](payment-mapping.md)** - Set up payment, shipping, and status mappings
+1. **[Create the balance records](balance-records.md)** - Required before the first order import
+2. **[Configure Orderwise Integration](orderwise-integration.md)** - Set up the main integration settings
+3. **[Set up Stock Updates](stock-updates.md)** - Configure inventory synchronization
+4. **[Configure Mappings](payment-mapping.md)** - Set up payment, shipping, and status mappings
 
 ---
 

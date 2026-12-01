@@ -26,6 +26,8 @@ links:
   link: getting-started.md
 - text: Session Setup
   link: session-setup.md
+- text: Balance records
+  link: balance-records.md
 - text: Orderwise Integration
   link: orderwise-integration.md
 - text: FAQ
