@@ -174,4 +174,4 @@ The app connects OrderWise to Shopify. If you're currently using Shopify as midd
 
 ---
 
-**Still stuck?** Check the [Troubleshooting Guide](troubleshooting.md) or [get in touch with the Shopwise team](https://shopwise-orderwise-integration.myshopify.com/pages/contact).
+**Still stuck?** Check the [Troubleshooting Guide](troubleshooting.md), then raise a ticket from [Support and SLAs](support.md).

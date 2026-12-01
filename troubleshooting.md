@@ -241,6 +241,8 @@ SMTP settings control email notifications for integration issues.
 
 ## Getting Additional Help
 
+Raise every request through **[Support and SLAs](support.md)**. Use the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884), [rixxo.com/support](https://rixxo.com/support), or the **Get Support** form on the ShopWise listing in the Shopify App Store. Please avoid Slack, WhatsApp and phone. Work starts once a ticket exists, and the response time runs from that point.
+
 ### Before Contacting Support
 
 1. **Review This Guide**: Check troubleshooting steps
@@ -250,7 +252,9 @@ SMTP settings control email notifications for integration issues.
 
 ### Information to Provide
 
-When seeking help, provide:
+The form asks for an issue type (Setup, Sync issue, Billing, Feature request, or Other) and an impact (Critical, High, Medium, or Low). Those two fields decide how quickly we respond. Definitions, tiers and response times are on [Support and SLAs](support.md).
+
+Also include:
 - Specific error messages from Log Manager
 - Configuration details (without sensitive data)
 - Steps to reproduce the issue
@@ -258,6 +262,7 @@ When seeking help, provide:
 
 ### Support Resources
 
+- **[Support and SLAs](support.md)**: How to raise a request, and when you can expect a response
 - **Log Manager**: Primary debugging tool
 - **Configuration Guides**: Step-by-step setup instructions
 - **This Troubleshooting Guide**: Common issues and solutions
@@ -265,4 +270,4 @@ When seeking help, provide:
 
 ---
 
-**Need more help?** Review the specific configuration guides or check the Log Manager for detailed error information.
+**Need more help?** Raise a ticket from [Support and SLAs](support.md).

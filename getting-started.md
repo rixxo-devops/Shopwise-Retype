@@ -57,13 +57,14 @@ Once you have access to the app settings, you're ready to:
 
 ## Need Help Getting Started?
 
-Get in touch with the [Shopwise team](https://shopwise-orderwise-integration.myshopify.com/pages/contact).
+Raise a ticket from **[Support and SLAs](support.md)**. The form asks for an issue type and an impact, and those decide how quickly we respond.
 
 ## Support
 
 If you encounter any issues during setup:
 - Check the [Troubleshooting Guide](troubleshooting.md)
 - Review the [Log Manager](troubleshooting.md#log-manager) for error details
+- Raise a request through [Support and SLAs](support.md)
 - Ensure all prerequisites are met before proceeding
 
 ---
