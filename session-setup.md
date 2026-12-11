@@ -53,6 +53,8 @@ Review all settings and confirm they fit your site's behavior:
 - **Use CVariant system tax code**: **Ticked**
 - **Show sales price inc. tax**: **Ticked**. Leave this on. ShopWise sends gross line prices and does not ask OrderWise to calculate them. See [Balance records](balance-records.md).
 
+ShopWise does **not** send tax codes on order lines or delivery. The two system tax-code fallbacks above must stay on, or OrderWise can reject the order (typically with a **400**). OrderWise then works out VAT from the gross amount the customer paid, using those fallback tax codes. It does not use Shopify's VAT figure. A penny or two difference on the VAT line is normal, and a percentage discount in OrderWise may not display as exactly the same percentage Shopify showed, because OrderWise calculates that percentage itself. The order **total** should still match Shopify.
+
 ### Customer Configuration
 - **Add Customer Contact to existing customer if not found**: **Ticked**
 

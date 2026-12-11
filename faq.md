@@ -100,6 +100,16 @@ This is typically a custom build but is being considered as a generic feature.
 
 Yes — it passes exactly the values Shopify sends. If a line item has the taxable flag set to false, that goes down to OrderWise as-is. OrderWise must be configured to accept zero-tax lines; this is an OrderWise-side setting, not something the app controls.
 
+ShopWise does **not** send tax codes on lines or delivery. Keep **Use delivery method system tax code if not provided** and **Use variant system tax code if not provided** ticked on the OrderWise session. If those are off, OrderWise can return a **400**. OrderWise calculates VAT from the gross amount the customer paid, using those fallback tax codes — not from Shopify's VAT figure. A penny or two on the VAT line is normal, and a percentage discount may not display as exactly the same percentage as in Shopify. The order **total** should still match Shopify. See [Session Setup](session-setup.md) and [Balance records](balance-records.md).
+
+### What tag does ShopWise add after OrderWise accepts an order?
+
+`orderWiseID_` followed by the OrderWise order number, for example `orderWiseID_1234567`. The prefix is fixed and cannot be changed per store. See [Orderwise Integration](orderwise-integration.md#order-tags).
+
+### How are warranties, accessories and services sent to OrderWise?
+
+Each add-on is sent as its own OrderWise line under its own SKU. ShopWise does not pass a parent link back to the appliance, so warranties are not tied to a parent product in OrderWise. Hidden line properties that start with an underscore (`_`) are ignored — they stay on the Shopify order and do not block import. See [Orderwise Integration](orderwise-integration.md#warranties-accessories-and-services).
+
 ### Can I pass order notes or custom fields through to OrderWise?
 
 Yes, with customisation. Shopify doesn't have a standard location for custom order data, so the mapping needs to be defined based on your specific setup. Order notes can be mapped to customer notes in OrderWise; other fields depend on what analysis fields you have in OrderWise.
@@ -124,6 +134,10 @@ Yes. The export definition is editable SQL. You can filter by stock location, pr
 
 Yes. Enable **multi stock location** in Stock Settings, map each Shopify location to an OrderWise stock location ID (**System → Global → Stock Locations**), and use the multi-location export SQL (which returns `sku`, `freeStock`, and `StocklocationId`). There is a separate SQL variant for manufactured/kit stock. See [Stock Updates](stock-updates.md#multi-stock-locations) for the queries and fulfilment behaviour — if a line needs stock from more than one location, ShopWise splits it into multiple line items, one per location.
 
+### Does stock sync allow for stock Shopify has already committed?
+
+No. ShopWise sets Shopify available quantity to the OrderWise free-stock figure and does not reduce it for stock Shopify has already committed. During a hold, or in the gap before an order reaches OrderWise, the next stock update can put that unit back on sale. Available matching OrderWise free stock — including in that window — is the expected result. See [Stock Updates](stock-updates.md#how-available-quantity-is-set).
+
 ## Product Sync
 
 ### Does product sync only update existing products, or does it create new ones too?
@@ -138,6 +152,10 @@ Yes. The only required field in the export definition is **SKU**. If you only in
 
 Yes. Product sync won't run unless you've added an export definition ID to the configuration. If you leave that field blank, it simply doesn't run.
 
+### How does product price sync work when a Shopify variant is on sale?
+
+A variant is on sale when its compare-at price is higher than its selling price. While it is on sale, an OrderWise price update moves the compare-at price and leaves the sale price as it is. To end the sale, clear the compare-at price in Shopify and leave the selling price; the next product sync then writes the OrderWise price into the selling price. If the OrderWise price is lower than the live sale price, clear compare-at first — Shopify will not save a compare-at that is lower than the selling price. See [Product Updates](product-updates.md#sale-prices-and-compare-at).
+
 ### We have duplicate SKUs in Shopify (e.g. VAT and non-VAT variants of the same product). How does the stock sync handle this?
 
 This is an edge case the app hasn't been specifically designed for. One viable workaround is to use OrderWise's alternate code feature — assign a different SKU to the zero-VAT variant, and include alternate codes in the export definition query so both variants get updated. This needs to be tested and scoped.
@@ -150,7 +168,7 @@ It uses a second API export definition — a SQL query that returns orders where
 
 ### Will tracking numbers be passed back to Shopify?
 
-This is in development. The field is included in the order status export definition already, but the feature to surface it in Shopify wasn't live as of the calls reviewed.
+Yes, when OrderWise marks an order fulfilled. ShopWise fulfils the whole of the **first fulfilment** on the Shopify order and adds the tracking from that update. Fulfilment is at order level — it is not split by line or by part of a quantity, and a later parcel is not added as a second fulfilment. Only orders placed in the **last five days** are picked up. A warranty that does not ship usually sits on its own fulfilment and is not closed separately, so the order can stay partially fulfilled. See [Order Status Mapping](status-mapping.md#fulfilment-behaviour).
 
 ## Credit & B2B
 

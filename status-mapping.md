@@ -124,6 +124,23 @@ The export definition returns data in this format:
 - **Case Sensitive**: Include proper capitalization
 - **Spacing**: Include exact spacing and punctuation
 
+## Fulfilment Behaviour
+
+Status sync fulfils at **order level**, not line by line.
+
+When OrderWise marks an order fulfilled, ShopWise:
+
+- Fulfils the **whole of the first fulfilment** on the Shopify order
+- Adds the tracking details from that OrderWise update
+- Does **not** split fulfilment by line or by part of a quantity
+- Does **not** add a later parcel as a second fulfilment
+
+This only picks up orders placed in the **last five days**.
+
+### Warranties and non-shipping lines
+
+A warranty (or similar add-on) that does not ship usually sits on its own Shopify fulfilment. ShopWise does not close that fulfilment separately, so the order can remain **partially fulfilled**. That is expected.
+
 ## Example Status Mappings
 
 ```

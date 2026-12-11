@@ -127,6 +127,22 @@ The export definition returns data in this format:
 - `commodityCode` → HS code metafield
 - `countryCodeOfOrigin` → Country of origin metafield
 
+## Sale Prices and Compare-at
+
+A variant is **on sale** when its Shopify compare-at price is higher than its selling price.
+
+While a variant is on sale, an OrderWise price update moves the **compare-at** price and leaves the **sale (selling) price** as it is.
+
+To end the sale:
+
+1. Clear the compare-at price in Shopify
+2. Leave the selling price as it is
+3. The next product sync writes the OrderWise price into the selling price
+
+Until that sync runs, customers still see the old sale price.
+
+If the OrderWise price drops **below** the live sale price, Shopify will not save a compare-at price that is lower than the selling price, so both prices stay as they are. Clear the compare-at price first, then the next sync can apply the lower price.
+
 ## Adding New Field Mappings
 
 ### Step 1: Add Field to Export Definition

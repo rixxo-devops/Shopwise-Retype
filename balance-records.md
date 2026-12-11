@@ -33,6 +33,7 @@ ShopWise sends this when the product lines plus delivery are lower than the Shop
 * When the figures already match, no discount or surcharge is sent.
 * A partly fulfilled line keeps the previous unit-price calculation. Any gap on that order is still posted on the discount or surcharge.
 * The eCommerce session must keep **Show sales price inc. tax** on. ShopWise sends `itemGross` only, with `calculateLineSystemPrice` false.
+* ShopWise does not send tax codes. Keep **Use Delivery Method system tax code** and **Use CVariant system tax code** ticked on the session, or OrderWise can reject the order with a 400. OrderWise works out VAT from the gross amount using those fallbacks. It does not use Shopify's VAT figure, so a penny or two on the VAT line is normal, and a discount percentage in OrderWise may not match Shopify's displayed percentage exactly. The order total should still match Shopify.
 
 ## Check after go-live
 

@@ -80,6 +80,24 @@ This field is for notifications of failed orders. Any email addresses entered he
 
 **Recommended**: Use a monitored email address for your integration team.
 
+## Order Tags
+
+Once OrderWise has accepted an order, ShopWise tags the Shopify order with:
+
+```text
+orderWiseID_<OrderWise order number>
+```
+
+Example: `orderWiseID_1234567`.
+
+The prefix is fixed for every store. It cannot be changed per shop in the app settings.
+
+## Warranties, Accessories and Services
+
+Each add-on on a Shopify order is sent to OrderWise as its **own line**, under its own SKU. ShopWise does not pass a parent link back to the appliance, so on an order with two appliances the warranties are not tied to a parent in OrderWise.
+
+Hidden line properties that start with an underscore (`_`) are ignored. They stay on the Shopify order and do not stop the import.
+
 ## Configuration Summary
 
 Once you've configured all basic settings, your integration should include:

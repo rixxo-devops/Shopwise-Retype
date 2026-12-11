@@ -8,7 +8,14 @@ Stock Updates keeps your Shopify stock levels synchronized with OrderWise. ShopW
 - **Data Source**: OrderWise export definition provides SKU and free stock data
 - **Update Frequency**: ShopWise checks for updates every 15 minutes
 - **Sync Direction**: OrderWise → Shopify (one-way sync)
+- **Available quantity**: Shopify available is set to the OrderWise **free stock** figure
 - **Optional**: Enable multi stock location in Stock Settings to sync and fulfil by mapped Shopify ↔ OrderWise locations
+
+## How Available Quantity Is Set
+
+ShopWise sets Shopify's **available** quantity to the free-stock figure from OrderWise. It does **not** adjust that figure for stock Shopify has already committed (for example orders on hold, or orders not yet accepted in OrderWise).
+
+During a hold, and in the gap before an order reaches OrderWise, the next stock update can put that unit back on sale. The expected result is that available matches OrderWise free stock, including in that window.
 
 ## Prerequisites
 
@@ -286,7 +293,7 @@ When multi stock location is enabled and an order line needs stock from more tha
 - **Standard stock**: do not change field names (`sku`, `freeStock`)
 - **Multi stock location**: do not change field names (`sku`, `freeStock`, `StocklocationId`)
 - **SKU must match exactly** (case-sensitive, including spaces)
-- **freeStock**: Usually represents available/allocatable stock
+- **freeStock**: Published to Shopify as available quantity with no adjustment for committed Shopify stock
 - **StocklocationId**: Must match mapped OrderWise stock location IDs
 
 ### Performance Considerations
