@@ -91,7 +91,7 @@ The export definition returns data in this format:
   "sku": "TEST-123",
   "name": "test product 32",
   "brand": null,
-  "weight": 15.0,
+  "weight": "15kg",
   "length": 10.0,
   "height": 10.0,
   "width": 0.0,
@@ -101,6 +101,8 @@ The export definition returns data in this format:
   "taxRateId": 1
 }
 ```
+
+> **Weight format:** Return the weight value together with its unit (for example `"15kg"` or `"500g"`). Do not send a bare number or hardcode the unit to `kg` — use the unit from your source data.
 
 ## Field Mapping Configuration
 
@@ -116,7 +118,7 @@ The export definition returns data in this format:
 **Product Information**
 - `name` → Product title or description metafield
 - `brand` → Brand metafield
-- `weight` → Weight metafield
+- `weight` → Shopify weight (value + unit; see [Weight Unit Mapping](#weight-unit-mapping))
 - `length`, `height`, `width` → Dimensions metafields
 
 **Pricing Information**
@@ -126,6 +128,30 @@ The export definition returns data in this format:
 **Compliance Fields**
 - `commodityCode` → HS code metafield
 - `countryCodeOfOrigin` → Country of origin metafield
+
+## Weight Unit Mapping
+
+When mapping product weight, return the **weight value together with its unit** (for example `80kg`, `500g`, or `2 pounds`). ShopWise parses the value and unit, then maps the unit to the corresponding Shopify weight unit before updating the product in Shopify.
+
+There is **no need to hardcode the weight unit to `kg`**. Use whichever supported unit your source data provides.
+
+### Supported unit mappings
+
+| Source unit | Shopify unit |
+| --- | --- |
+| `g` / `grams` | `GRAMS` |
+| `kg` / `kilograms` | `KILOGRAMS` |
+| `lb` / `pounds` | `POUNDS` |
+| `oz` / `ounces` | `OUNCES` |
+
+### Examples
+
+```json
+"weight": "80kg"
+"weight": "500g"
+"weight": "2 pounds"
+"weight": "12oz"
+```
 
 ## Adding New Field Mappings
 
@@ -170,8 +196,8 @@ Shopify Metafield: custom.brand
 Type: single_line_text_field
 
 OrderWise Field: weight
-Shopify Metafield: custom.weight
-Type: number_decimal
+Shopify Weight: value + unit (e.g. "15kg")
+Mapped unit: kg → KILOGRAMS (see Weight Unit Mapping)
 
 OrderWise Field: commodityCode
 Shopify Metafield: customs.hs_code
