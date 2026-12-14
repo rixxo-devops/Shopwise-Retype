@@ -2,12 +2,13 @@
 input: .
 output: .retype
 
-# Exclude legacy, non-Shopwise documentation from the docs site
+# Exclude legacy trees, and files that must not be published
 exclude:
   - directwatertanks-magento
   - odb
   - odb-forks-prepared
   - rixxo-firedepot-project-m2
+  - AGENTS.md
 
 url: shopwise-docs.example.com # Use your website address here
 
