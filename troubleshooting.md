@@ -241,7 +241,7 @@ SMTP settings control email notifications for integration issues.
 
 ## Getting Additional Help
 
-Raise every request through **[Support and SLAs](support.md)**. Use the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884), [rixxo.com/support](https://rixxo.com/support), or the **Get Support** form on the ShopWise listing in the Shopify App Store. Please avoid Slack, WhatsApp and phone. Work starts once a ticket exists, and the response time runs from that point.
+Raise every request on the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884). Do not email `support@rixxo.com`. That address does not work. The form works whether or not you are signed in to Asana. The same form is on [rixxo.com/support](https://rixxo.com/support) and on the **Get Support** button on the ShopWise listing in the Shopify App Store. Please avoid email, Slack, WhatsApp and phone. Work starts once a ticket exists, and the response time runs from that point. Tiers and response times are on **[Support and SLAs](support.md)**.
 
 ### Before Contacting Support
 
@@ -270,4 +270,4 @@ Also include:
 
 ---
 
-**Need more help?** Raise a ticket from [Support and SLAs](support.md).
+**Need more help?** Raise a ticket on the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884). Do not email `support@rixxo.com`. See [Support and SLAs](support.md).

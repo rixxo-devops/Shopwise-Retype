@@ -43,12 +43,12 @@ Configure payment methods and shipping options to ensure orders process correctl
 
 - Check the **[Troubleshooting Guide](troubleshooting.md)** for common issues
 - Review the **[Log Manager](troubleshooting.md#log-manager)** section for debugging
-- Raise a request through **[Support and SLAs](support.md)**. That page covers the form, impact levels, your support tier, and response times
+- Raise a request on the **[ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884)**. Do not email `support@rixxo.com`. Impact levels, your support tier and response times are on **[Support and SLAs](support.md)**
 - Ensure all prerequisites are met before starting setup
 
 ## Need Help Getting Started?
 
-Raise a ticket from **[Support and SLAs](support.md)**. Please use the support form rather than Slack, WhatsApp or phone, so the request is logged and the response time starts.
+Raise a ticket on the **[ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884)**. Do not email `support@rixxo.com`: that address does not work. The form works whether or not you are signed in to Asana. Please use the form rather than Slack, WhatsApp or phone, so the request is logged and the response time starts. See **[Support and SLAs](support.md)**.
 
 ---
 

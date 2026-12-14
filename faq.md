@@ -192,4 +192,4 @@ The app connects OrderWise to Shopify. If you're currently using Shopify as midd
 
 ---
 
-**Still stuck?** Check the [Troubleshooting Guide](troubleshooting.md), then raise a ticket from [Support and SLAs](support.md).
+**Still stuck?** Check the [Troubleshooting Guide](troubleshooting.md), then raise a ticket on the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884). Do not email `support@rixxo.com`. See [Support and SLAs](support.md).

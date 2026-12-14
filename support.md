@@ -11,15 +11,20 @@ This page explains how to get help with ShopWise, how we prioritise requests, an
 
 ## How to raise a request
 
-Raise every ShopWise request through one of these routes:
+Use the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884).
 
-- [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884)
-- [rixxo.com/support](https://rixxo.com/support), which opens the same form
+The form works whether or not you are signed in to Asana. You do not need an Asana account.
+
+Do not email `support@rixxo.com`. That address does not work, and a message sent there never becomes a ticket.
+
+The same form is also available here:
+
+- [rixxo.com/support](https://rixxo.com/support)
 - The **Get Support** form on the ShopWise listing in the Shopify App Store
 
 Each request creates a ticket in our support system. That ticket is the single record of your issue: every update, question and decision is recorded there, so nothing gets lost between people or channels.
 
-**Please avoid Slack, WhatsApp and phone.** If you contact us another way, we will log the request for you, but work starts only once a ticket exists. Your response time runs from that point, so the form is always the fastest route.
+**Please avoid email, Slack, WhatsApp and phone.** If you contact us another way, we will log the request for you, but work starts only once a ticket exists. Your response time runs from that point, so the form is always the fastest route.
 
 ### What to include
 

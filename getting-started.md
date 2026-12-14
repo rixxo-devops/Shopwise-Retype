@@ -57,14 +57,14 @@ Once you have access to the app settings, you're ready to:
 
 ## Need Help Getting Started?
 
-Raise a ticket from **[Support and SLAs](support.md)**. The form asks for an issue type and an impact, and those decide how quickly we respond.
+Raise a ticket on the **[ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884)**. Do not email `support@rixxo.com`. The form works whether or not you are signed in to Asana. It asks for an issue type and an impact, and those decide how quickly we respond. See **[Support and SLAs](support.md)**.
 
 ## Support
 
 If you encounter any issues during setup:
 - Check the [Troubleshooting Guide](troubleshooting.md)
 - Review the [Log Manager](troubleshooting.md#log-manager) for error details
-- Raise a request through [Support and SLAs](support.md)
+- Raise a request on the [ShopWise support form](https://form.asana.com/?k=b0S6P7EyAUXfP-KHvlFWRQ&d=1148996136280884). Do not email `support@rixxo.com`. See [Support and SLAs](support.md)
 - Ensure all prerequisites are met before proceeding
 
 ---
