@@ -9,6 +9,7 @@ exclude:
   - odb-forks-prepared
   - rixxo-firedepot-project-m2
   - AGENTS.md
+  - internal-shopwise-functionality.md
 
 url: shopwise-docs.example.com # Use your website address here
 
