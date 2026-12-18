@@ -110,6 +110,10 @@ ShopWise does **not** send tax codes on lines or delivery. Keep **Use delivery m
 
 Each add-on is sent as its own OrderWise line under its own SKU. ShopWise does not pass a parent link back to the appliance, so warranties are not tied to a parent product in OrderWise. Hidden line properties that start with an underscore (`_`) are ignored — they stay on the Shopify order and do not block import. See [Orderwise Integration](orderwise-integration.md#warranties-accessories-and-services).
 
+### How does ShopWise set the promised date?
+
+The promised date is the date OrderWise uses for despatch planning. By default ShopWise sets it to the Shopify order date, in UK time. Under **Additional settings**, in the **Promised date** group, you can count forward a number of days (Saturday and Sunday are excluded unless you untick them), or leave the date out so the eCommerce session sets it. ShopWise writes the same date on the order header and on every line. Orders already in OrderWise keep the date they were given. See [Promised date](promised-date.md).
+
 ### Can I pass order notes or custom fields through to OrderWise?
 
 Yes, with customisation. Shopify doesn't have a standard location for custom order data, so the mapping needs to be defined based on your specific setup. Order notes can be mapped to customer notes in OrderWise; other fields depend on what analysis fields you have in OrderWise.

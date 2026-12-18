@@ -25,7 +25,7 @@ Shopwise is a powerful integration app that connects your Shopify store with Ord
 ## Key Features
 
 ### 🔄 **Order Synchronization**
-Automatically transfer orders from Shopify to Orderwise with proper mapping of customers, products, and payment methods.
+Automatically transfer orders from Shopify to Orderwise with proper mapping of customers, products, and payment methods. ShopWise can set the OrderWise promised date from the Shopify order date, add a number of days, or leave it for the eCommerce session. See [Promised date](promised-date.md).
 
 ### 📦 **Inventory Sync**
 Keep your Shopify stock levels updated with real-time data from Orderwise using configurable export definitions.

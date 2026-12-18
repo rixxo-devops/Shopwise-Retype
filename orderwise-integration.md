@@ -98,6 +98,14 @@ Each add-on on a Shopify order is sent to OrderWise as its **own line**, under i
 
 Hidden line properties that start with an underscore (`_`) are ignored. They stay on the Shopify order and do not stop the import.
 
+## Promised date
+
+The promised date is the date OrderWise uses for despatch planning. Each Shopify store has its own setting, under **Additional settings**, in the **Promised date** group.
+
+The default is the date the order was placed in Shopify, in UK time. You can count forward a number of days, or leave the date off the order so the eCommerce session sets it from its own rules. The choice applies only to orders imported after you save it.
+
+See **[Promised date](promised-date.md)** for how the days are counted, and for what is written on the order header and on each line.
+
 ## Configuration Summary
 
 Once you've configured all basic settings, your integration should include:
